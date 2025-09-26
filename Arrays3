@@ -1,0 +1,31 @@
+let orders = [
+  ["Latte", "Tea", "Espresso"],          // Drinks (row 0)
+  ["Croissant", "Muffin", "Bagel"]       // Pastries (row 1)
+];
+
+console.log("Number of drink orders:", orders[0].length);   // Output: 3
+console.log("Number of pastry orders:", orders[1].length);  // Output: 3
+
+console.log(orders[0][0]); // First drink: Latte
+console.log(orders[1][2]); // Last pastry: Bagel
+console.log(orders[0][2]); // Third drink: Espresso
+
+let categoryIndex = 1; // Pastries
+let orderIndex = 0;    // First item
+console.log(orders[categoryIndex][orderIndex]); // Output: Croissant
+
+for (let i = 0; i < orders[0].length; i++) {
+  console.log("Drink:", orders[0][i]);
+}
+
+// Add new drink order: "Flat White"
+orders[0].push("Flat White");
+
+// Log updated number of drinks
+console.log("Updated number of drink orders:", orders[0].length); // Output: 4
+
+// Declare variables to dynamically access the new order
+let row = 0; // Drinks category
+let column = orders[0].length - 1; // Last item index
+console.log("Newly added drink order:", orders[row][column]); // Output: Flat White
+
